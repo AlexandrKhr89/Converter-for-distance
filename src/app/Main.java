@@ -9,14 +9,21 @@ public class Main {
         System.out.println("Version 1.0");
 
         double miles = 12;
+        double kms = 80;
 
         double kilometers = convMilesToKilometers(miles);
+        double milesInKilometers = convKilometersToMiles(miles);
 
-        System.out.println("Result is " + kilometers + " kilometers ");
+        System.out.println("Result is " + kilometers + " kilometers and " +
+                milesInKilometers + " miles");
 
     }
 
     private static double convMilesToKilometers(double miles){
         return miles * CONV_K;
+    }
+
+    private static double convKilometersToMiles(double kms){
+        return kms / CONV_K;
     }
 }
